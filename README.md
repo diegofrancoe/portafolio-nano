@@ -66,3 +66,7 @@ assets/          Brand and project media
 
 <p align="center"><strong>Production:</strong> https://bernardofrancoe.com/</p>
 <p align="center">Design and development by <strong>Diego Franco</strong>.</p>
+
+## Cloud development
+
+See [CLOUD.md](CLOUD.md) for the consolidated branch, browser setup, private configuration and verification steps.
