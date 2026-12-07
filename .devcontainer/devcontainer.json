@@ -1,0 +1,13 @@
+{
+  "name": "portafolio-nano",
+  "image": "mcr.microsoft.com/devcontainers/python:3.12-bookworm",
+  "forwardPorts": [
+    8080
+  ],
+  "portsAttributes": {
+    "8080": {
+      "label": "portafolio-nano",
+      "onAutoForward": "notify"
+    }
+  }
+}
